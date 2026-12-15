@@ -1,99 +1,64 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Marco%20Padilla%20G%C3%B3mez&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Machine%20Learning%20and%20Backend&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
-</p>
+# Marco Padilla Gómez
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=640&lines=Ingeniero+del+Software+%7C+Universidad+de+Sevilla;Machine+Learning+%2B+NLP+con+FinBERT;Backend+con+Spring+Boot%2C+Django+y+Flask;Buscando+mi+primera+oportunidad+en+Sevilla+o+remoto" alt="Typing SVG" />
-  </a>
-</p>
+**Ingeniero del Software por la Universidad de Sevilla. Datos, machine learning y backend.**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/marco-padilla-gomez/"><img src="https://img.shields.io/badge/LinkedIn-Marco%20Padilla%20G%C3%B3mez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Sevilla-Espa%C3%B1a-203a43?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Open%20to%20work-Junior%20%7C%20Backend%20%7C%20ML-2ea44f?style=for-the-badge"/>
-</p>
+Construyo productos de datos completos: desde la captura y el modelo hasta una web que cualquiera puede abrir. Busco mi primer empleo en datos, ML o backend, en Sevilla o en remoto.
 
----
+[**Portfolio: maarcoopg.es**](https://maarcoopg.es) · [**LinkedIn**](https://www.linkedin.com/in/marco-padilla-gomez/)
 
-## Sobre mí
-
-```yaml
-nombre:      Marco Padilla Gómez
-formacion:   Grado en Ingeniería Informática – Ingeniería del Software (Universidad de Sevilla, ETSII)
-intereses:   [Machine Learning, NLP, Backend, APIs REST, Seguridad de sistemas]
-ahora_mismo: Buscando mi primera oportunidad como Software Engineer (Sevilla / remoto)
-```
-
----
-
-## Stack tecnológico
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,react,spring,django,flask,mysql,postgres,git,github,docker,maven,linux,latex,vscode&perline=8" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FinBERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=flat-square&logo=owasp&logoColor=white"/>
-</p>
-
----
-
-## Proyectos destacados
+## Proyectos
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/maarcoopg/tfg-ml-financial-sentiment">TFG · ML Financial Sentiment</a></h3>
-      <p>Modelo híbrido de aprendizaje automático que combina análisis técnico y sentimiento de noticias financieras (FinBERT) para predecir tendencias bursátiles en AAPL, TSLA, NVDA, MSFT y SPY.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/FinBERT-NLP-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Escape Pods</h3>
-      <p>Aplicación web de juego multijugador: creación de partidas, lobby con código compartible, unión de 2 a 5 jugadores y gestión de estados. API REST securizada y frontend en React.</p>
-      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+    <td width="46%"><a href="https://pulso-pvpc.netlify.app"><img src="img/pulso.jpg" alt="Web de Pulso PVPC con el precio de la luz de hoy y el pronóstico" width="100%"></a></td>
+    <td valign="top">
+      <h3>Pulso PVPC</h3>
+      <p>Pronostica el precio horario de la electricidad en España a 2 a 7 días vista y se actualiza solo cada día.</p>
+      <p><b>17,6 % menos error</b> que repetir el último día publicado, medido en 365 días sin usar información futura.</p>
+      <p><sub>Python · LightGBM · GitHub Actions · React</sub></p>
+      <p><a href="https://pulso-pvpc.netlify.app">Ver la web</a> · <a href="https://github.com/maarcoopg/pulso-pvpc">Código</a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ISPP-2425-G4/borroo">Borroo</a></h3>
-      <p>Plataforma web desarrollada en equipo en la asignatura ISPP. API REST con autenticación JWT (SimpleJWT), gestión de artículos con imágenes y base de datos MariaDB.</p>
-      <img src="https://img.shields.io/badge/Django%20REST-092E20?style=flat-square&logo=django&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+    <td width="46%"><a href="https://vigia-motores.netlify.app"><img src="img/vigia.jpg" alt="Panel de Vigía con un motor turbofán en 3D" width="100%"></a></td>
+    <td valign="top">
+      <h3>Vigía</h3>
+      <p>Mantenimiento predictivo: estima cuánta vida le queda a un motor de avión y con qué riesgo, con datos simulados por la NASA.</p>
+      <p><b>12,4 ciclos de error (RMSE)</b> en el test oficial FD001, usado una sola vez y con las predicciones congeladas antes.</p>
+      <p><sub>Python · PyTorch · LightGBM · ONNX · React · Three.js</sub></p>
+      <p><a href="https://vigia-motores.netlify.app">Ver la web</a> · <a href="https://github.com/maarcoopg/vigia-predictive-maintenance">Código</a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/poke-hub/poke-hub">poke-hub</a></h3>
-      <p>Adaptación de UVLHub en Flask: repositorio de datasets con borradores privados, modelos de datos y migraciones con Alembic, desarrollado con flujo de trabajo de equipo en GitHub.</p>
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
+  </tr>
+  <tr>
+    <td width="46%"><a href="https://marea-ems.netlify.app"><img src="img/marea.jpg" alt="Nave industrial simulada en 3D con placas solares, batería y cámara de frío" width="100%"></a></td>
+    <td valign="top">
+      <h3>Marea</h3>
+      <p>Decide cada día cuándo cargar y usar la batería de una nave industrial simulada, con precios y meteorología reales.</p>
+      <p><b>40 % menos coste de energía</b> que la mejor regla simple, en un único examen de 343 días de 2026.</p>
+      <p><sub>Python · Pyomo · HiGHS · LightGBM · React · Three.js</sub></p>
+      <p><a href="https://marea-ems.netlify.app">Ver la web</a> · <a href="https://marea-ems.netlify.app/examen-final">Cómo se evaluó</a></p>
     </td>
   </tr>
 </table>
 
----
+### En desarrollo: [Cimiento](https://github.com/maarcoopg/cimiento)
 
-## Estadísticas en GitHub
+Tubería diaria de datos abiertos que reconstruye la historia de las viviendas turísticas de Sevilla a partir de un registro que solo publica la foto del día. Incluye contrato de datos, cuarentena de capturas defectuosas, historial de versiones (SCD2) y controles de privacidad antes de publicar.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=maarcoopg&theme=tokyonight&hide_border=true&background=0d1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
-</p>
+<sub>Python · dbt · DuckDB · Parquet · GitHub Actions · Docker</sub>
 
-<p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/38bdf8/maarcoopg" alt="Contribuciones de maarcoopg" />
-</p>
+### Proyectos de la universidad
 
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
-</p>
+- [**Sentimiento financiero**](https://github.com/maarcoopg/tfg-ml-financial-sentiment) (TFG): estudia si las noticias, analizadas con FinBERT, ayudan a predecir la siguiente sesión de cuatro empresas. No se encontró una mejora general y robusta, y los resultados negativos también están publicados.
+- [**poke-hub**](https://github.com/poke-hub/poke-hub) (en equipo): repositorio de datasets en Flask con borradores privados, migraciones con Alembic e integración continua.
+- [**Twitch relacional**](https://github.com/maarcoopg/trabajo-twitch-relacional) (en pareja): clasificación de usuarios combinando la estructura de la red y sus atributos.
+
+## Tecnologías
+
+| Área | Herramientas |
+|---|---|
+| **Datos y ML** | Python, pandas, scikit-learn, LightGBM, PyTorch, ONNX, FinBERT |
+| **Ingeniería de datos** | SQL, dbt, DuckDB, Parquet, GitHub Actions |
+| **Backend** | Java, Spring Boot, Spring Security, Django REST, Flask, PostgreSQL, MariaDB |
+| **Web** | TypeScript, JavaScript, React, Three.js |
+| **Herramientas** | Git, Docker, Linux, pytest, JUnit |
