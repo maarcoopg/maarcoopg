@@ -39,13 +39,17 @@ Construyo productos de datos completos: desde la captura y el modelo hasta una w
       <p><a href="https://marea-ems.netlify.app">Ver la web</a> · <a href="https://marea-ems.netlify.app/examen-final">Cómo se evaluó</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="46%"><a href="https://collacion.netlify.app"><img src="img/collacion.jpg" alt="Portada de Collación con las viviendas turísticas inscritas en Sevilla" width="100%"></a></td>
+    <td valign="top">
+      <h3>Collación</h3>
+      <p>Tubería diaria de datos abiertos que reconstruye la historia de las viviendas turísticas de Sevilla a partir de un registro que solo enseña lo que hay hoy.</p>
+      <p><b>98 controles de calidad</b> en cada ejecución, historial de versiones (SCD2) y solo totales mensuales, para proteger la privacidad.</p>
+      <p><sub>Python · dbt · DuckDB · Parquet · GitHub Actions · Docker</sub></p>
+      <p><a href="https://collacion.netlify.app">Ver la web</a> · <a href="https://github.com/maarcoopg/collacion">Código</a></p>
+    </td>
+  </tr>
 </table>
-
-### En desarrollo: [Cimiento](https://github.com/maarcoopg/cimiento)
-
-Tubería diaria de datos abiertos que reconstruye la historia de las viviendas turísticas de Sevilla a partir de un registro que solo publica la foto del día. Incluye contrato de datos, cuarentena de capturas defectuosas, historial de versiones (SCD2) y controles de privacidad antes de publicar.
-
-<sub>Python · dbt · DuckDB · Parquet · GitHub Actions · Docker</sub>
 
 ### Proyectos de la universidad
 
